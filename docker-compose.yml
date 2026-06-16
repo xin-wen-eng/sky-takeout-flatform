@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: sky_takeout_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: sky_admin
+      POSTGRES_PASSWORD: sky_password123
+      POSTGRES_DB: sky_takeout
+    ports:
+      - "5433:5432"  # 💡 仅仅修改了这里，用 5433 错开冲突
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
