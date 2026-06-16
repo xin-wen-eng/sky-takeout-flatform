@@ -8,7 +8,7 @@ from app.core.database import SessionLocal, engine
 from app.core.security import get_password_hash
 from app.models import Category, Dish, DishFlavor, Employee, Order, OrderDetail, ShoppingCart
 from app.models.base import Base
-from app.api.v1 import category, dish, employee, order, shop, shopping_cart
+from app.api.v1 import category, dish, employee, order, shop, shopping_cart, upload
 
 
 def init_db() -> None:
@@ -57,6 +57,7 @@ if settings.BACKEND_CORS_ORIGINS:
 app.include_router(employee.router, prefix=f"{settings.API_V1_STR}/admin/employee", tags=["Employee"])
 app.include_router(category.router, prefix=f"{settings.API_V1_STR}/admin/category", tags=["Category"])
 app.include_router(dish.router, prefix=f"{settings.API_V1_STR}/admin/dish", tags=["Dish"])
+app.include_router(upload.router, prefix=f"{settings.API_V1_STR}/admin/upload", tags=["Upload"])
 app.include_router(shop.admin_router, prefix=f"{settings.API_V1_STR}/admin/shop", tags=["Shop"])
 app.include_router(order.admin_router, prefix=f"{settings.API_V1_STR}/admin/order", tags=["Order"])
 
