@@ -1,0 +1,109 @@
+<svg viewBox="0 0 900 460" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,sans-serif">
+  <defs><clipPath id="r"><rect width="900" height="460" rx="12"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="900" height="48" fill="#1E293B"/>
+    <text x="24" y="30" fill="white" font-size="16" font-weight="600">Sky Takeout</text>
+    <rect x="130" y="16" width="48" height="18" rx="4" fill="rgba(255,107,53,0.2)"/>
+    <text x="140" y="29" fill="#FF6B35" font-size="10" font-weight="500">Admin</text>
+
+    <rect y="48" width="900" height="412" fill="#FAFAFA"/>
+    <text x="24" y="76" fill="#94A3B8" font-size="11">Dashboard / </text>
+    <text x="88" y="76" fill="#1E293B" font-size="11" font-weight="500">Dish management</text>
+
+    <text x="24" y="108" fill="#1E293B" font-size="18" font-weight="600">Dishes</text>
+    <rect x="82" y="93" width="60" height="22" rx="11" fill="#EAF3DE"/>
+    <text x="91" y="108" fill="#3B6D11" font-size="11">2 active</text>
+    <rect x="150" y="93" width="72" height="22" rx="11" fill="#F1F5F9"/>
+    <text x="159" y="108" fill="#94A3B8" font-size="11">6 disabled</text>
+    <rect x="740" y="88" width="136" height="32" rx="8" fill="#FF6B35"/>
+    <text x="772" y="109" fill="white" font-size="13" font-weight="500">+ Add dish</text>
+
+    <!-- Table header -->
+    <rect x="24" y="130" width="852" height="36" rx="8" fill="#F1F5F9"/>
+    <text x="40" y="153" fill="#64748B" font-size="11" font-weight="500">Dish</text>
+    <text x="260" y="153" fill="#64748B" font-size="11" font-weight="500">Category</text>
+    <text x="370" y="153" fill="#64748B" font-size="11" font-weight="500">Price</text>
+    <text x="450" y="153" fill="#64748B" font-size="11" font-weight="500">Flavors</text>
+    <text x="700" y="153" fill="#64748B" font-size="11" font-weight="500">Status</text>
+    <text x="800" y="153" fill="#64748B" font-size="11" font-weight="500">Actions</text>
+
+    <!-- Row 1: 红油小面 (active) -->
+    <rect x="24" y="166" width="852" height="72" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <rect x="40" y="178" width="44" height="44" rx="8" fill="#FFECD2"/>
+    <text x="49" y="207" font-size="24">&#x1F35C;</text>
+    <text x="94" y="196" fill="#1E293B" font-size="13" font-weight="500">&#x7EA2;&#x6CB9;&#x5C0F;&#x9762;</text>
+    <text x="94" y="213" fill="#94A3B8" font-size="10">&#x91CD;&#x5E86;&#x7279;&#x8272;&#x5C0F;&#x5403;</text>
+    <text x="260" y="205" fill="#64748B" font-size="12">Burgers</text>
+    <text x="370" y="205" fill="#1E293B" font-size="14" font-weight="500">$12.00</text>
+    <rect x="450" y="188" width="34" height="18" rx="4" fill="#FFF3ED"/>
+    <text x="455" y="201" fill="#D85A30" font-size="9">&#x5FAE;&#x8FA3;</text>
+    <rect x="488" y="188" width="34" height="18" rx="4" fill="#FFF3ED"/>
+    <text x="493" y="201" fill="#D85A30" font-size="9">&#x4E2D;&#x8FA3;</text>
+    <rect x="526" y="188" width="34" height="18" rx="4" fill="#FFF3ED"/>
+    <text x="531" y="201" fill="#D85A30" font-size="9">&#x91CD;&#x8FA3;</text>
+    <rect x="450" y="210" width="34" height="18" rx="4" fill="#E1F5EE"/>
+    <text x="455" y="223" fill="#0F6E56" font-size="9">&#x8C46;&#x82BD;</text>
+    <rect x="488" y="210" width="34" height="18" rx="4" fill="#E1F5EE"/>
+    <text x="493" y="223" fill="#0F6E56" font-size="9">&#x9752;&#x83DC;</text>
+    <rect x="526" y="210" width="34" height="18" rx="4" fill="#E1F5EE"/>
+    <text x="531" y="223" fill="#0F6E56" font-size="9">&#x9E21;&#x86CB;</text>
+    <rect x="690" y="194" width="56" height="22" rx="11" fill="#EAF3DE"/>
+    <text x="698" y="209" fill="#3B6D11" font-size="11">On sale</text>
+    <text x="800" y="200" fill="#FF6B35" font-size="14">&#x270E;</text>
+    <text x="824" y="200" fill="#94A3B8" font-size="14">&#x23F8;</text>
+    <text x="848" y="200" fill="#F09595" font-size="14">&#x1F5D1;</text>
+
+    <!-- Row 2: Classic Burger (active) -->
+    <rect x="24" y="238" width="852" height="72" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <rect x="40" y="250" width="44" height="44" rx="8" fill="#E8F5E9"/>
+    <text x="49" y="279" font-size="24">&#x1F354;</text>
+    <text x="94" y="268" fill="#1E293B" font-size="13" font-weight="500">Classic Burger</text>
+    <text x="94" y="285" fill="#94A3B8" font-size="10">Smoke test item</text>
+    <text x="260" y="277" fill="#64748B" font-size="12">Burgers</text>
+    <text x="370" y="277" fill="#1E293B" font-size="14" font-weight="500">$9.99</text>
+    <rect x="450" y="264" width="32" height="18" rx="4" fill="#FFF3ED"/>
+    <text x="455" y="277" fill="#D85A30" font-size="9">mild</text>
+    <rect x="486" y="264" width="46" height="18" rx="4" fill="#FFF3ED"/>
+    <text x="491" y="277" fill="#D85A30" font-size="9">medium</text>
+    <rect x="536" y="264" width="26" height="18" rx="4" fill="#FFF3ED"/>
+    <text x="541" y="277" fill="#D85A30" font-size="9">hot</text>
+    <rect x="690" y="266" width="56" height="22" rx="11" fill="#EAF3DE"/>
+    <text x="698" y="281" fill="#3B6D11" font-size="11">On sale</text>
+    <text x="800" y="278" fill="#FF6B35" font-size="14">&#x270E;</text>
+    <text x="824" y="278" fill="#94A3B8" font-size="14">&#x23F8;</text>
+    <text x="848" y="278" fill="#F09595" font-size="14">&#x1F5D1;</text>
+
+    <!-- Row 3: 宫保鸡丁 (disabled) -->
+    <g opacity="0.45">
+    <rect x="24" y="310" width="852" height="72" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <rect x="40" y="322" width="44" height="44" rx="8" fill="#FFF9C4"/>
+    <text x="49" y="351" font-size="24">&#x1F414;</text>
+    <text x="94" y="340" fill="#1E293B" font-size="13" font-weight="500">&#x5BAB;&#x4FDD;&#x9E21;&#x4E01;</text>
+    <text x="94" y="357" fill="#94A3B8" font-size="10">&#x5DDD;&#x83DC;&#x7ECF;&#x5178;</text>
+    <text x="260" y="349" fill="#64748B" font-size="12">Burgers</text>
+    <text x="370" y="349" fill="#1E293B" font-size="14" font-weight="500">$35.00</text>
+    <text x="450" y="349" fill="#B4B2A9" font-size="11">No flavors</text>
+    <rect x="690" y="338" width="62" height="22" rx="11" fill="#F1F5F9"/>
+    <text x="698" y="353" fill="#94A3B8" font-size="11">Disabled</text>
+    </g>
+
+    <!-- Row 4: 红油小面 copy (disabled) -->
+    <g opacity="0.45">
+    <rect x="24" y="382" width="852" height="72" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <rect x="40" y="394" width="44" height="44" rx="8" fill="#FFECD2"/>
+    <text x="49" y="423" font-size="24">&#x1F35C;</text>
+    <text x="94" y="412" fill="#1E293B" font-size="13" font-weight="500">&#x7EA2;&#x6CB9;&#x5C0F;&#x9762;_220255</text>
+    <text x="94" y="429" fill="#94A3B8" font-size="10">&#x91CD;&#x5E86;&#x7279;&#x8272;&#x5C0F;&#x5403;</text>
+    <text x="260" y="421" fill="#64748B" font-size="12">Burgers</text>
+    <text x="370" y="421" fill="#1E293B" font-size="14" font-weight="500">$12.00</text>
+    <rect x="450" y="408" width="34" height="18" rx="4" fill="#FFF3ED"/>
+    <text x="455" y="421" fill="#D85A30" font-size="9">&#x5FAE;&#x8FA3;</text>
+    <rect x="488" y="408" width="34" height="18" rx="4" fill="#FFF3ED"/>
+    <text x="493" y="421" fill="#D85A30" font-size="9">&#x4E2D;&#x8FA3;</text>
+    <rect x="526" y="408" width="34" height="18" rx="4" fill="#FFF3ED"/>
+    <text x="531" y="421" fill="#D85A30" font-size="9">&#x91CD;&#x8FA3;</text>
+    <rect x="690" y="410" width="62" height="22" rx="11" fill="#F1F5F9"/>
+    <text x="698" y="425" fill="#94A3B8" font-size="11">Disabled</text>
+    </g>
+  </g>
+</svg>

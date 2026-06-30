@@ -1,0 +1,96 @@
+<svg viewBox="0 0 900 500" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,sans-serif">
+  <defs><clipPath id="r"><rect width="900" height="500" rx="12"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="900" height="48" fill="#1E293B"/>
+    <text x="24" y="30" fill="white" font-size="16" font-weight="600">Sky Takeout</text>
+    <rect x="130" y="16" width="48" height="18" rx="4" fill="rgba(255,107,53,0.2)"/>
+    <text x="140" y="29" fill="#FF6B35" font-size="10" font-weight="500">Admin</text>
+
+    <rect y="48" width="900" height="452" fill="#FAFAFA"/>
+    <text x="24" y="76" fill="#94A3B8" font-size="11">Dashboard / </text>
+    <text x="88" y="76" fill="#1E293B" font-size="11" font-weight="500">Order management</text>
+
+    <!-- Stats row -->
+    <rect x="24" y="90" width="205" height="64" rx="10" fill="white" stroke="#F0F0F0" stroke-width="1"/>
+    <rect x="36" y="104" width="36" height="36" rx="8" fill="#EEEDFE"/>
+    <text x="45" y="128" fill="#534AB7" font-size="16">&#x1F4CB;</text>
+    <text x="82" y="116" fill="#94A3B8" font-size="10">Total orders</text>
+    <text x="82" y="138" fill="#1E293B" font-size="18" font-weight="600">2</text>
+
+    <rect x="241" y="90" width="205" height="64" rx="10" fill="white" stroke="#F0F0F0" stroke-width="1"/>
+    <rect x="253" y="104" width="36" height="36" rx="8" fill="#FAEEDA"/>
+    <text x="262" y="128" fill="#854F0B" font-size="16">&#x23F3;</text>
+    <text x="299" y="116" fill="#94A3B8" font-size="10">Pending</text>
+    <text x="299" y="138" fill="#854F0B" font-size="18" font-weight="600">2</text>
+
+    <rect x="458" y="90" width="205" height="64" rx="10" fill="white" stroke="#F0F0F0" stroke-width="1"/>
+    <rect x="470" y="104" width="36" height="36" rx="8" fill="#EAF3DE"/>
+    <text x="479" y="128" fill="#3B6D11" font-size="16">&#x2713;</text>
+    <text x="516" y="116" fill="#94A3B8" font-size="10">Completed</text>
+    <text x="516" y="138" fill="#1E293B" font-size="18" font-weight="600">0</text>
+
+    <rect x="675" y="90" width="201" height="64" rx="10" fill="white" stroke="#F0F0F0" stroke-width="1"/>
+    <rect x="687" y="104" width="36" height="36" rx="8" fill="#E6F1FB"/>
+    <text x="696" y="128" fill="#185FA5" font-size="16">$</text>
+    <text x="733" y="116" fill="#94A3B8" font-size="10">Revenue</text>
+    <text x="733" y="138" fill="#1E293B" font-size="18" font-weight="600">$29.97</text>
+
+    <!-- Filter chips -->
+    <rect x="24" y="170" width="76" height="28" rx="14" fill="#FF6B35"/>
+    <text x="38" y="189" fill="white" font-size="11" font-weight="500">All orders</text>
+    <rect x="108" y="170" width="110" height="28" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="120" y="189" fill="#64748B" font-size="11">Pending payment</text>
+    <rect x="226" y="170" width="82" height="28" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="238" y="189" fill="#64748B" font-size="11">In delivery</text>
+    <rect x="316" y="170" width="80" height="28" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="328" y="189" fill="#64748B" font-size="11">Completed</text>
+
+    <!-- Table header -->
+    <rect x="24" y="212" width="852" height="36" rx="8" fill="#F1F5F9"/>
+    <text x="40" y="235" fill="#64748B" font-size="11" font-weight="500">Order number</text>
+    <text x="200" y="235" fill="#64748B" font-size="11" font-weight="500">Customer</text>
+    <text x="380" y="235" fill="#64748B" font-size="11" font-weight="500">Items</text>
+    <text x="600" y="235" fill="#64748B" font-size="11" font-weight="500">Amount</text>
+    <text x="700" y="235" fill="#64748B" font-size="11" font-weight="500">Status</text>
+    <text x="810" y="235" fill="#64748B" font-size="11" font-weight="500">Detail</text>
+
+    <!-- Order row 1 -->
+    <rect x="24" y="248" width="852" height="90" fill="#FFFBF7" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="40" y="273" fill="#1E293B" font-size="11" font-family="monospace">#...225257ef</text>
+    <text x="40" y="290" fill="#94A3B8" font-size="10">Jun 29, 10:52 PM</text>
+    <text x="200" y="273" fill="#1E293B" font-size="13" font-weight="500">John</text>
+    <text x="200" y="290" fill="#94A3B8" font-size="10">&#x260E; 555-1234</text>
+    <text x="200" y="305" fill="#94A3B8" font-size="10">&#x1F4CD; 123 Main St</text>
+    <text x="380" y="273" fill="#1E293B" font-size="12">Classic Burger x2</text>
+    <rect x="380" y="282" width="140" height="20" rx="4" fill="#F8FAFC"/>
+    <text x="388" y="296" fill="#64748B" font-size="10">&#x1F4AC; No onions please</text>
+    <text x="600" y="283" fill="#1E293B" font-size="16" font-weight="500">$19.98</text>
+    <rect x="690" y="272" width="58" height="22" rx="11" fill="#FAEEDA"/>
+    <text x="698" y="287" fill="#854F0B" font-size="11">Pending</text>
+    <circle cx="830" cy="283" r="14" fill="none" stroke="#FF6B35" stroke-width="1.5"/>
+    <text x="824" y="288" fill="#FF6B35" font-size="13">&#x1F441;</text>
+
+    <!-- Order row 2 -->
+    <rect x="24" y="338" width="852" height="90" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="40" y="363" fill="#1E293B" font-size="11" font-family="monospace">#...0150414d</text>
+    <text x="40" y="380" fill="#94A3B8" font-size="10">Jun 10, 1:50 AM</text>
+    <text x="200" y="363" fill="#1E293B" font-size="13" font-weight="500">Test User</text>
+    <text x="200" y="380" fill="#94A3B8" font-size="10">&#x260E; 555-0100</text>
+    <text x="200" y="395" fill="#94A3B8" font-size="10">&#x1F4CD; 1 Main St, Seattle</text>
+    <text x="380" y="363" fill="#1E293B" font-size="12">Classic Burger x1</text>
+    <rect x="380" y="370" width="46" height="16" rx="4" fill="#FFF3ED"/>
+    <text x="386" y="382" fill="#D85A30" font-size="9">medium</text>
+    <rect x="380" y="392" width="86" height="20" rx="4" fill="#F8FAFC"/>
+    <text x="388" y="406" fill="#64748B" font-size="10">&#x1F4AC; smoke test</text>
+    <text x="600" y="373" fill="#1E293B" font-size="16" font-weight="500">$9.99</text>
+    <rect x="690" y="362" width="58" height="22" rx="11" fill="#FAEEDA"/>
+    <text x="698" y="377" fill="#854F0B" font-size="11">Pending</text>
+    <circle cx="830" cy="373" r="14" fill="none" stroke="#FF6B35" stroke-width="1.5"/>
+    <text x="824" y="378" fill="#FF6B35" font-size="13">&#x1F441;</text>
+
+    <!-- Pagination -->
+    <text x="24" y="460" fill="#94A3B8" font-size="11">Showing 1-2 of 2 orders</text>
+    <rect x="836" y="444" width="28" height="24" rx="6" fill="#FF6B35"/>
+    <text x="846" y="460" fill="white" font-size="12" font-weight="500">1</text>
+  </g>
+</svg>

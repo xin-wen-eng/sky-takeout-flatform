@@ -1,0 +1,92 @@
+<svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,sans-serif">
+  <defs>
+    <clipPath id="round"><rect width="900" height="520" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <!-- Nav -->
+    <rect width="900" height="48" fill="#1E293B"/>
+    <text x="24" y="30" fill="white" font-size="16" font-weight="600">Sky Takeout</text>
+    <rect x="130" y="16" width="48" height="18" rx="4" fill="rgba(255,107,53,0.2)"/>
+    <text x="140" y="29" fill="#FF6B35" font-size="10" font-weight="500">Admin</text>
+    <circle cx="840" cy="24" r="16" fill="#334155"/>
+    <text x="834" y="28" fill="#94A3B8" font-size="12">A</text>
+    <text x="862" y="28" fill="#CBD5E1" font-size="12">Administrator</text>
+
+    <!-- Breadcrumb -->
+    <rect y="48" width="900" height="520" fill="#FAFAFA"/>
+    <text x="24" y="76" fill="#94A3B8" font-size="11">Dashboard / </text>
+    <text x="88" y="76" fill="#1E293B" font-size="11" font-weight="500">Employee management</text>
+
+    <!-- Title row -->
+    <text x="24" y="108" fill="#1E293B" font-size="18" font-weight="600">Employees</text>
+    <rect x="118" y="93" width="52" height="22" rx="11" fill="#F1F5F9"/>
+    <text x="130" y="108" fill="#64748B" font-size="11">7 total</text>
+
+    <!-- Add button -->
+    <rect x="740" y="88" width="136" height="32" rx="8" fill="#FF6B35"/>
+    <text x="764" y="109" fill="white" font-size="13" font-weight="500">+ Add employee</text>
+
+    <!-- Table header -->
+    <rect x="24" y="130" width="852" height="36" rx="8" fill="#F1F5F9"/>
+    <text x="40" y="153" fill="#64748B" font-size="11" font-weight="500">Employee</text>
+    <text x="250" y="153" fill="#64748B" font-size="11" font-weight="500">Username</text>
+    <text x="440" y="153" fill="#64748B" font-size="11" font-weight="500">Phone</text>
+    <text x="600" y="153" fill="#64748B" font-size="11" font-weight="500">Status</text>
+    <text x="740" y="153" fill="#64748B" font-size="11" font-weight="500">Actions</text>
+
+    <!-- Row 1: Admin -->
+    <rect x="24" y="166" width="852" height="64" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <circle cx="56" cy="198" r="17" fill="#EEEDFE"/>
+    <text x="51" y="203" fill="#534AB7" font-size="13" font-weight="500">A</text>
+    <text x="82" y="193" fill="#1E293B" font-size="13" font-weight="500">Administrator</text>
+    <text x="82" y="208" fill="#94A3B8" font-size="10">ID: 000...000</text>
+    <text x="250" y="200" fill="#1E293B" font-size="12" font-family="monospace">admin</text>
+    <text x="440" y="200" fill="#64748B" font-size="12">000-000-0000</text>
+    <rect x="590" y="188" width="54" height="22" rx="11" fill="#EAF3DE"/>
+    <text x="600" y="203" fill="#3B6D11" font-size="11">Active</text>
+    <circle cx="750" cy="198" r="12" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="744" y="202" fill="#94A3B8" font-size="12">&#x270E;</text>
+    <circle cx="784" cy="198" r="12" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="778" y="202" fill="#94A3B8" font-size="12">&#x1F512;</text>
+
+    <!-- Row 2 -->
+    <rect x="24" y="230" width="852" height="64" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <circle cx="56" cy="262" r="17" fill="#E6F1FB"/>
+    <text x="49" y="267" fill="#185FA5" font-size="13" font-weight="500">&#x5F20;</text>
+    <text x="82" y="257" fill="#1E293B" font-size="13" font-weight="500">&#x5F20;&#x4E09;&#xFF08;&#x5DF2;&#x66F4;&#x65B0;&#xFF09;</text>
+    <text x="82" y="272" fill="#94A3B8" font-size="10">Male</text>
+    <text x="250" y="264" fill="#1E293B" font-size="12" font-family="monospace">zhangsan_193047</text>
+    <text x="440" y="264" fill="#64748B" font-size="12">139-0013-9001</text>
+    <rect x="590" y="252" width="54" height="22" rx="11" fill="#EAF3DE"/>
+    <text x="600" y="267" fill="#3B6D11" font-size="11">Active</text>
+
+    <!-- Row 3 -->
+    <rect x="24" y="294" width="852" height="64" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <circle cx="56" cy="326" r="17" fill="#FBEAF0"/>
+    <text x="49" y="331" fill="#993556" font-size="13" font-weight="500">&#x674E;</text>
+    <text x="82" y="321" fill="#1E293B" font-size="13" font-weight="500">&#x674E;&#x56DB;</text>
+    <text x="82" y="336" fill="#94A3B8" font-size="10">Female</text>
+    <text x="250" y="328" fill="#1E293B" font-size="12" font-family="monospace">lisi_193048</text>
+    <text x="440" y="328" fill="#64748B" font-size="12">138-0013-8002</text>
+    <rect x="590" y="316" width="54" height="22" rx="11" fill="#EAF3DE"/>
+    <text x="600" y="331" fill="#3B6D11" font-size="11">Active</text>
+
+    <!-- Row 4 -->
+    <rect x="24" y="358" width="852" height="64" fill="white" stroke="#F1F5F9" stroke-width="1"/>
+    <circle cx="56" cy="390" r="17" fill="#E1F5EE"/>
+    <text x="49" y="395" fill="#0F6E56" font-size="13" font-weight="500">&#x738B;</text>
+    <text x="82" y="385" fill="#1E293B" font-size="13" font-weight="500">&#x738B;&#x4E94;</text>
+    <text x="82" y="400" fill="#94A3B8" font-size="10">Male</text>
+    <text x="250" y="392" fill="#1E293B" font-size="12" font-family="monospace">wangwu_193048</text>
+    <text x="440" y="392" fill="#64748B" font-size="12">138-0013-8003</text>
+    <rect x="590" y="380" width="54" height="22" rx="11" fill="#EAF3DE"/>
+    <text x="600" y="395" fill="#3B6D11" font-size="11">Active</text>
+
+    <!-- Pagination -->
+    <text x="24" y="456" fill="#94A3B8" font-size="11">Showing 1-4 of 7 employees</text>
+    <rect x="810" y="440" width="28" height="24" rx="6" fill="#FF6B35"/>
+    <text x="820" y="456" fill="white" font-size="12" font-weight="500">1</text>
+    <rect x="844" y="440" width="28" height="24" rx="6" fill="#F1F5F9"/>
+    <text x="854" y="456" fill="#64748B" font-size="12">2</text>
+  </g>
+</svg>

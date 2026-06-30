@@ -1,0 +1,77 @@
+<svg viewBox="0 0 900 480" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,sans-serif">
+  <defs><clipPath id="r"><rect width="900" height="480" rx="12"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="900" height="48" fill="#1E293B"/>
+    <text x="24" y="30" fill="white" font-size="16" font-weight="600">Sky Takeout</text>
+    <rect x="130" y="16" width="48" height="18" rx="4" fill="rgba(255,107,53,0.2)"/>
+    <text x="140" y="29" fill="#FF6B35" font-size="10" font-weight="500">Admin</text>
+
+    <rect y="48" width="900" height="432" fill="#FAFAFA"/>
+    <text x="24" y="76" fill="#94A3B8" font-size="11">Dashboard / </text>
+    <text x="88" y="76" fill="#1E293B" font-size="11" font-weight="500">Category management</text>
+
+    <text x="24" y="108" fill="#1E293B" font-size="18" font-weight="600">Categories</text>
+    <rect x="118" y="93" width="52" height="22" rx="11" fill="#F1F5F9"/>
+    <text x="130" y="108" fill="#64748B" font-size="11">4 total</text>
+    <rect x="740" y="88" width="136" height="32" rx="8" fill="#FF6B35"/>
+    <text x="760" y="109" fill="white" font-size="13" font-weight="500">+ Add category</text>
+
+    <!-- Card 1: Chinese Classics -->
+    <rect x="24" y="130" width="418" height="150" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="390" cy="160" r="30" fill="#FFF3ED"/>
+    <text x="380" y="168" font-size="26">&#x1F961;</text>
+    <circle cx="44" cy="155" r="4" fill="#4ADE80"/>
+    <text x="54" y="159" fill="#94A3B8" font-size="10">Active</text>
+    <text x="40" y="185" fill="#1E293B" font-size="15" font-weight="500">Chinese Classics</text>
+    <text x="40" y="204" fill="#94A3B8" font-size="12">Sort order: 1 &#x2022; Type: Dish</text>
+    <text x="40" y="222" fill="#B4B2A9" font-size="10">Created Jun 29, 2026</text>
+    <rect x="40" y="238" width="50" height="26" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="50" y="255" fill="#64748B" font-size="11">Edit</text>
+    <rect x="98" y="238" width="64" height="26" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="107" y="255" fill="#64748B" font-size="11">Disable</text>
+    <rect x="170" y="238" width="30" height="26" rx="6" fill="none" stroke="#F09595" stroke-width="1"/>
+    <text x="178" y="255" fill="#A32D2D" font-size="13">&#x1F5D1;</text>
+
+    <!-- Card 2: Burgers -->
+    <rect x="458" y="130" width="418" height="150" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="824" cy="160" r="30" fill="#EAF3DE"/>
+    <text x="814" y="168" font-size="26">&#x1F354;</text>
+    <circle cx="478" cy="155" r="4" fill="#4ADE80"/>
+    <text x="488" y="159" fill="#94A3B8" font-size="10">Active</text>
+    <text x="474" y="185" fill="#1E293B" font-size="15" font-weight="500">Burgers</text>
+    <text x="474" y="204" fill="#94A3B8" font-size="12">Sort order: 1 &#x2022; Type: Dish</text>
+    <text x="474" y="222" fill="#B4B2A9" font-size="10">Created Jun 10, 2026</text>
+    <rect x="474" y="238" width="50" height="26" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="484" y="255" fill="#64748B" font-size="11">Edit</text>
+    <rect x="532" y="238" width="64" height="26" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="541" y="255" fill="#64748B" font-size="11">Disable</text>
+
+    <!-- Card 3: Japanese Cuisine -->
+    <rect x="24" y="296" width="418" height="150" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="390" cy="326" r="30" fill="#FAEEDA"/>
+    <text x="380" y="334" font-size="26">&#x1F363;</text>
+    <circle cx="44" cy="321" r="4" fill="#4ADE80"/>
+    <text x="54" y="325" fill="#94A3B8" font-size="10">Active</text>
+    <text x="40" y="351" fill="#1E293B" font-size="15" font-weight="500">Japanese Cuisine</text>
+    <text x="40" y="370" fill="#94A3B8" font-size="12">Sort order: 2 &#x2022; Type: Dish</text>
+    <text x="40" y="388" fill="#B4B2A9" font-size="10">Created Jun 29, 2026</text>
+    <rect x="40" y="404" width="50" height="26" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="50" y="421" fill="#64748B" font-size="11">Edit</text>
+    <rect x="98" y="404" width="64" height="26" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="107" y="421" fill="#64748B" font-size="11">Disable</text>
+
+    <!-- Card 4: Beverages -->
+    <rect x="458" y="296" width="418" height="150" rx="12" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="824" cy="326" r="30" fill="#E1F5EE"/>
+    <text x="814" y="334" font-size="26">&#x1F9CB;</text>
+    <circle cx="478" cy="321" r="4" fill="#4ADE80"/>
+    <text x="488" y="325" fill="#94A3B8" font-size="10">Active</text>
+    <text x="474" y="351" fill="#1E293B" font-size="15" font-weight="500">Beverages</text>
+    <text x="474" y="370" fill="#94A3B8" font-size="12">Sort order: 3 &#x2022; Type: Dish</text>
+    <text x="474" y="388" fill="#B4B2A9" font-size="10">Created Jun 29, 2026</text>
+    <rect x="474" y="404" width="50" height="26" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="484" y="421" fill="#64748B" font-size="11">Edit</text>
+    <rect x="532" y="404" width="64" height="26" rx="6" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="541" y="421" fill="#64748B" font-size="11">Disable</text>
+  </g>
+</svg>
